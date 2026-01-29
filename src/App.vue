@@ -1,7 +1,7 @@
 <script setup lang="ts"></script>
 
 <template>
-  <h1 class="italic">Hello world</h1>
+  <Message class="italic">Hello world</Message>
 </template>
 
 <style scoped></style>
